@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:47:25Z",
+  "updated_at": "2026-12-14T12:02:32Z",
   "artists": [
     {
       "name": "Lucky Daye",
@@ -27,9 +27,9 @@
       "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
     },
     {
-      "name": "Khamari",
-      "genre": "indie r&b",
-      "image": "https://i.scdn.co/image/ab6761610000f1786921bdf2ddc6e84970fd172e"
+      "name": "Future",
+      "genre": "rap",
+      "image": "https://i.scdn.co/image/ab6761610000f1782c472c891062acb4f3068583"
     }
   ]
 }

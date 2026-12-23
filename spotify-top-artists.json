@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:31:11Z",
+  "updated_at": "2026-12-23T12:59:20Z",
   "artists": [
     {
       "name": "Lucky Daye",
@@ -12,24 +12,24 @@
       "image": "https://i.scdn.co/image/ab6761610000f17895ef459a84c75fbdc20a070c"
     },
     {
-      "name": "Leon Thomas",
-      "genre": "r&b",
-      "image": "https://i.scdn.co/image/ab6761610000f178c6c4f4aaf40ebee92b8a8228"
-    },
-    {
       "name": "Maroon 5",
       "genre": "pop",
       "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
     },
     {
-      "name": "GIVĒON",
-      "genre": "r&b",
-      "image": "https://i.scdn.co/image/ab6761610000f178e357870455bc56f7ef4147f8"
-    },
-    {
       "name": "Future",
       "genre": "rap",
       "image": "https://i.scdn.co/image/ab6761610000f1782c472c891062acb4f3068583"
+    },
+    {
+      "name": "Khamari",
+      "genre": "indie r&b",
+      "image": "https://i.scdn.co/image/ab6761610000f1786921bdf2ddc6e84970fd172e"
+    },
+    {
+      "name": "Leon Thomas",
+      "genre": "r&b",
+      "image": "https://i.scdn.co/image/ab6761610000f178c6c4f4aaf40ebee92b8a8228"
     }
   ]
 }

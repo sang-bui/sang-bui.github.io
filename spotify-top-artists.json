@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:18:14Z",
+  "updated_at": "2026-12-27T03:56:41Z",
   "artists": [
     {
       "name": "Lucky Daye",
@@ -22,14 +22,14 @@
       "image": "https://i.scdn.co/image/ab6761610000f1782c472c891062acb4f3068583"
     },
     {
-      "name": "Khamari",
-      "genre": "indie r&b",
-      "image": "https://i.scdn.co/image/ab6761610000f1786921bdf2ddc6e84970fd172e"
-    },
-    {
       "name": "Leon Thomas",
       "genre": "r&b",
       "image": "https://i.scdn.co/image/ab6761610000f178c6c4f4aaf40ebee92b8a8228"
+    },
+    {
+      "name": "Khamari",
+      "genre": "indie r&b",
+      "image": "https://i.scdn.co/image/ab6761610000f1786921bdf2ddc6e84970fd172e"
     }
   ]
 }

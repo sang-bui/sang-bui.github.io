@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:03:54Z",
+  "updated_at": "2027-01-01T05:01:16Z",
   "artists": [
     {
       "name": "Lucky Daye",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Maroon 5",
-      "genre": "pop",
+      "genre": null,
       "image": "https://i.scdn.co/image/ab6761610000f178f8349dfb619a7f842242de77"
     },
     {
